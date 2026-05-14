@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Xcode build output (per-user state inside the otherwise-tracked .xcodeproj)
+DerivedData/
+build/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Personal local Claude Code settings (shared settings.json stays tracked)
+.claude/
+
+# Reference / out-of-project trees we don't want in the repo
+xfractint-20.04p16/
+Downloaded/
+Fractint Source/
+screenshots/
+
+# Personal working notes — not for the repo
+FRACTALS.md
+FRACTAL-FORMULAS.md

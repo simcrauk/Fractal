@@ -1,0 +1,46 @@
+name: Fractal
+options:
+  bundleIdPrefix: com.simoncraig
+  deploymentTarget:
+    macOS: "14.0"
+  createIntermediateGroups: true
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    PRODUCT_BUNDLE_IDENTIFIER: com.simoncraig.Fractal
+    SWIFT_OBJC_BRIDGING_HEADER: Fractal/Fractal-Bridging-Header.h
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_STYLE: Automatic
+    DEAD_CODE_STRIPPING: YES
+    COMBINE_HIDPI_IMAGES: YES
+    # OFF: the double-double error-free transforms in Shaders.metal rely on the
+    # compiler not reassociating float arithmetic.
+    MTL_FAST_MATH: NO
+    # Picks up Fractal/Assets.xcassets/AppIcon.appiconset for the .app icon.
+    ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+
+targets:
+  Fractal:
+    type: application
+    platform: macOS
+    sources:
+      - Fractal
+      - path: Palettes
+        buildPhase: resources
+      - path: IFS
+        buildPhase: resources
+      - path: LSystems
+        buildPhase: resources
+      - path: Formulas
+        buildPhase: resources
+    info:
+      path: Fractal/Info.plist
+      properties:
+        CFBundleDisplayName: Fractal
+        CFBundleName: Fractal
+        LSApplicationCategoryType: public.app-category.graphics-design
+        LSMinimumSystemVersion: "14.0"
+        NSHighResolutionCapable: true
+        NSHumanReadableCopyright: ""
+        NSPrincipalClass: NSApplication

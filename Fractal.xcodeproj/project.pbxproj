@@ -1,0 +1,662 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		007EAD833B75568C33F48847 /* blues.map in Resources */ = {isa = PBXBuildFile; fileRef = 2A56F8DB212A5BAD62BD07E0 /* blues.map */; };
+		0407BBE9584EA76AB5C3CB57 /* IFSLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60E20B81D5D6DC7CADE3934A /* IFSLibrary.swift */; };
+		044D566AB6657046366AC208 /* Slideshow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 886DE91C558107CB7B8C644D /* Slideshow.swift */; };
+		05CE5E1E732A7A67E8CA10C0 /* AnimationExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A55D10314B150B841A556369 /* AnimationExporter.swift */; };
+		0702FB033E00F4E718DCF5BB /* grey.map in Resources */ = {isa = PBXBuildFile; fileRef = 14BE767374D37A391B42CB86 /* grey.map */; };
+		0975D8557CFDF5250702C1C8 /* froth3.map in Resources */ = {isa = PBXBuildFile; fileRef = E0FCA5E6543D7484008CD869 /* froth3.map */; };
+		1972518E02669D7165E81310 /* Palette.swift in Sources */ = {isa = PBXBuildFile; fileRef = 676546E99EDCB0FEBAEB3771 /* Palette.swift */; };
+		1A3F2CB25B44DF365FC70A08 /* FractalState.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE7641E647D0FE3CB56FFC99 /* FractalState.swift */; };
+		1CEC860D9F29CF260D1A13CB /* ColorStop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 117AFD2022898DABEDB31896 /* ColorStop.swift */; };
+		1D376FBB0210C15AF5AFF06F /* gamma1.map in Resources */ = {isa = PBXBuildFile; fileRef = 47B2D1CEF3805BA8990B4C2D /* gamma1.map */; };
+		1DB7C515A856A3893BDFBAC3 /* mfr_10.frm in Resources */ = {isa = PBXBuildFile; fileRef = C0B5C5606A9511A2FC059E0F /* mfr_10.frm */; };
+		1E3802E0C4CD74408001B8C3 /* headache.map in Resources */ = {isa = PBXBuildFile; fileRef = 4B0083CFF59A5B1A3EAFB6E5 /* headache.map */; };
+		1EBA1C1C867F2511E0D8EDED /* MetalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCB722AF497EBEA6EF99D3F1 /* MetalView.swift */; };
+		1F34D646E3419D7BFC7DE9DF /* test.frm in Resources */ = {isa = PBXBuildFile; fileRef = 9F88D86A1FA70E4E6CC9B91E /* test.frm */; };
+		252AAD5E28A972928D0E7694 /* MFR_13.frm in Resources */ = {isa = PBXBuildFile; fileRef = 80F88ED9C96A85CCFAA7EC68 /* MFR_13.frm */; };
+		267848B21923F9F28FF4FDB4 /* FractalType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 084DAFB81BCF1E4B1B8B08A1 /* FractalType.swift */; };
+		2855C44518867E22091137B2 /* default.map in Resources */ = {isa = PBXBuildFile; fileRef = E39B6370782B3AE3A7A2B02D /* default.map */; };
+		29F063A1BC51310A62E448A2 /* PaletteEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E70EB9CE97E76560DC4A869 /* PaletteEditorView.swift */; };
+		3354D6C435C1A9CE1A08699F /* fract200.frm in Resources */ = {isa = PBXBuildFile; fileRef = B1474277CDE396BB8CF1C646 /* fract200.frm */; };
+		35DBE3AC02F8333D67C8CBE9 /* LSystemLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3905A2C4E6D7EAA3C347F3CE /* LSystemLibrary.swift */; };
+		39A1BCE250534FB11E0F983E /* fract003.frm in Resources */ = {isa = PBXBuildFile; fileRef = 52552FED33A762A5AE59B67D /* fract003.frm */; };
+		3B644A6F3CC96A6AC5CC07A9 /* chroma.map in Resources */ = {isa = PBXBuildFile; fileRef = 999530218BEBE185E505608B /* chroma.map */; };
+		3F862283C62447CFEF36CE0F /* Bookmarks.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1A97DE3A48A3B2AD3D62821 /* Bookmarks.swift */; };
+		47B32D3B9256B4AA960CBEC6 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = D504B66F0E75B868872F2548 /* Shaders.metal */; };
+		4B046320EBDDE8C6D7884411 /* ikenaga.frm in Resources */ = {isa = PBXBuildFile; fileRef = 83BD0DA3628B7B32F1879AA0 /* ikenaga.frm */; };
+		4BCB27FBE2E2FFF555D9CC50 /* FormulaLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0377ED5C1151AF4221896BB5 /* FormulaLibrary.swift */; };
+		4E8CCA7446B0701A903B0F49 /* MFR_12.frm in Resources */ = {isa = PBXBuildFile; fileRef = FF4B06EAB7881861948ADF43 /* MFR_12.frm */; };
+		53C10D28620EAF6613CA7649 /* BookmarksWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB69E9149843DEF587A8DD2B /* BookmarksWindow.swift */; };
+		5A5757F8EAD0D8538FDD5649 /* glasses1.map in Resources */ = {isa = PBXBuildFile; fileRef = DF399419970224EC8DE72409 /* glasses1.map */; };
+		5EB6AA156C3E06FBD1C1E1F8 /* newton.frm in Resources */ = {isa = PBXBuildFile; fileRef = ADB619A82590B44C14BD1856 /* newton.frm */; };
+		5F1E6776FD43556FD1DE6B55 /* AnimationExportWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14C79EE9FB51714100BB6036 /* AnimationExportWindow.swift */; };
+		5FEBDCF2AA683DE2675BD0F7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD472EF8A1F1FEDED1A3C8A3 /* ContentView.swift */; };
+		638DB25F485DE936067CA601 /* paintjet.map in Resources */ = {isa = PBXBuildFile; fileRef = 6400D8497F1FE4CD5EE9622B /* paintjet.map */; };
+		6486E67D2AEEF50261E18916 /* test.lsys in Resources */ = {isa = PBXBuildFile; fileRef = FBCDBC8E19D5CF89916B06DC /* test.lsys */; };
+		712F4B0F132255FFC2C086CC /* green.map in Resources */ = {isa = PBXBuildFile; fileRef = 14497A62845391F591473CFE /* green.map */; };
+		7181B0396F77538CDC183862 /* goodega.map in Resources */ = {isa = PBXBuildFile; fileRef = 3F6467C858FB6763B421E10E /* goodega.map */; };
+		74364D75FA0000169A87B33E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 06F89F7651FFFABB1161B369 /* Assets.xcassets */; };
+		785A4B9747F7C9FA64C4E17A /* FractalCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AA9CFFC41CEC3C581A885E9 /* FractalCommands.swift */; };
+		79D2D3B5CBF7D7DB8FE3EBA3 /* fract002.frm in Resources */ = {isa = PBXBuildFile; fileRef = 10E5C62BAB02208714D6DD01 /* fract002.frm */; };
+		7CAF62F6B3E4DB28B5ABF765 /* topo.map in Resources */ = {isa = PBXBuildFile; fileRef = FB502048D49610C608ABBEC0 /* topo.map */; };
+		82EFA5B1FFEC1AB217CAE4E1 /* ParFile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7E80A9A8E44D86525D29841 /* ParFile.swift */; };
+		84D2C4BC07D7F97087C3705A /* AboutWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69C43319AF0E7B3ABE15B2DC /* AboutWindow.swift */; };
+		8999EE664D76E5116C9A5806 /* fractint.frm in Resources */ = {isa = PBXBuildFile; fileRef = 45CED7BA90A275AAD4EA119D /* fractint.frm */; };
+		915C22AB672B23D3121AB169 /* MFR_13_o.frm in Resources */ = {isa = PBXBuildFile; fileRef = 5EBD5A34E399ECEC81373237 /* MFR_13_o.frm */; };
+		9649302A03E7F32C73DF0613 /* HelpOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 48EAA4BB9DDFB772ADE7B76A /* HelpOverlay.swift */; };
+		977A84A5FAB41C20492E369E /* grid.map in Resources */ = {isa = PBXBuildFile; fileRef = 729DF57A0901D17EA45216EA /* grid.map */; };
+		9CE3F60FF48D98B2692A438A /* ParPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00287C8DFF9A27417A94E83 /* ParPickerView.swift */; };
+		A1F9ED799C46FA615B0B5718 /* royal.map in Resources */ = {isa = PBXBuildFile; fileRef = 48572D40A6B7026831F6396D /* royal.map */; };
+		A64CE4A8E794D7B411C16C81 /* FractalApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E723C60094F3F46664E83EB /* FractalApp.swift */; };
+		AA63F1FFAE3AE83A87E14051 /* froth616.map in Resources */ = {isa = PBXBuildFile; fileRef = 99FA986D875AD265CCFAEB6A /* froth616.map */; };
+		ADE7462E6A7B38CAFFF137D4 /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E95423C2050CF68EA4BED79 /* Renderer.swift */; };
+		B6968F1AE7586A311190BC30 /* altern.map in Resources */ = {isa = PBXBuildFile; fileRef = 8637823AAC41CDB6C0942C81 /* altern.map */; };
+		B9E89FFB374B3C0D27EC78F4 /* julitile.frm in Resources */ = {isa = PBXBuildFile; fileRef = 0B80B00CB576473EB667D427 /* julitile.frm */; };
+		BC3666F6824D66847B47F817 /* tiling.lsys in Resources */ = {isa = PBXBuildFile; fileRef = 253EC0A005F0CAD5E54604CD /* tiling.lsys */; };
+		BE4376E9C24054EE9C677CCA /* froth316.map in Resources */ = {isa = PBXBuildFile; fileRef = 0EC677447A5D5D02E4BC993A /* froth316.map */; };
+		BF6BA8DD0AD9865C4CB770AD /* defaultw.map in Resources */ = {isa = PBXBuildFile; fileRef = 25465F0F1C04AAE6D44B8AD3 /* defaultw.map */; };
+		C192B7563F4773538A27BBB7 /* fract001.frm in Resources */ = {isa = PBXBuildFile; fileRef = 21DACD16B5CBED54205FB97D /* fract001.frm */; };
+		C46E2991DDD881874EA114CF /* fierce.frm in Resources */ = {isa = PBXBuildFile; fileRef = E0A09896BB2EB242D8DC5846 /* fierce.frm */; };
+		C7DE2E18F40B1F28ABBE2B57 /* fract205.lsys in Resources */ = {isa = PBXBuildFile; fileRef = 7F06A25F65DFDE23B991D253 /* fract205.lsys */; };
+		C7E19749FB69C5E7433FCFBB /* fractint.ifs in Resources */ = {isa = PBXBuildFile; fileRef = 00110E308B710A45CC47CB7B /* fractint.ifs */; };
+		C8308AC21997C5012CB8B19B /* headach2.map in Resources */ = {isa = PBXBuildFile; fileRef = B31160F0A2DB814D71CFCB61 /* headach2.map */; };
+		CF804BBF17EE4174C2EB8058 /* froth6.map in Resources */ = {isa = PBXBuildFile; fileRef = 8E154E4B676DA22BFDBAE0B3 /* froth6.map */; };
+		D32244F9C744DC9C93F8E6CE /* SlideshowOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8B04D31B2895BE853A8C2A7 /* SlideshowOverlay.swift */; };
+		D34106B5CBC0AA93FB8F50DD /* gamma2.map in Resources */ = {isa = PBXBuildFile; fileRef = 4C269DD4F3337DF2915C91EE /* gamma2.map */; };
+		D4037DAD875B2C193989E3C5 /* fractint.lsys in Resources */ = {isa = PBXBuildFile; fileRef = DA205B93BC634181471FC9B8 /* fractint.lsys */; };
+		DAA8392F0839A18248C97BE0 /* firestrm.map in Resources */ = {isa = PBXBuildFile; fileRef = 13F5CCBDD2678038DEA18C41 /* firestrm.map */; };
+		DFC77213196A5A9958005A5E /* new_if.frm in Resources */ = {isa = PBXBuildFile; fileRef = 9764366708CBD33E8365A580 /* new_if.frm */; };
+		E65A4D3C8D8762809B75CC11 /* landscap.map in Resources */ = {isa = PBXBuildFile; fileRef = 4663E6AE902FA40A93C67528 /* landscap.map */; };
+		ECA250D37CFBCE9DA05865B2 /* fract196.frm in Resources */ = {isa = PBXBuildFile; fileRef = 1C917E8532B26AC905DE1B7A /* fract196.frm */; };
+		EED00BEB88AB3B38EA7B9FFA /* lyapunov.map in Resources */ = {isa = PBXBuildFile; fileRef = F2DFA530666006D4ADCD15A4 /* lyapunov.map */; };
+		EFEB0BFE1097A56C3AE38AA6 /* glasses2.map in Resources */ = {isa = PBXBuildFile; fileRef = F04E463C0452BA8F82021968 /* glasses2.map */; };
+		F1D5D3C8D8F90C21D55E805B /* fract_sy.frm in Resources */ = {isa = PBXBuildFile; fileRef = CC73230753D04DC289348346 /* fract_sy.frm */; };
+		F2BB4C798CE043C8A6E39701 /* neon.map in Resources */ = {isa = PBXBuildFile; fileRef = 11ADEBCC03975526D973D8BF /* neon.map */; };
+		F2E6266D950AE79007744C1E /* FractalMTKView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAC6E1EBD3413E65C4E38C91 /* FractalMTKView.swift */; };
+		F44211EE6647AB3F07844BE4 /* penrose.lsys in Resources */ = {isa = PBXBuildFile; fileRef = 314AD3342ED28A742817F725 /* penrose.lsys */; };
+		F6284A5FB485214992916181 /* volcano.map in Resources */ = {isa = PBXBuildFile; fileRef = CEA5889C9A619E3FEAD612A6 /* volcano.map */; };
+		FBD1ECCA414F2DFCB279C41B /* fract205.ifs in Resources */ = {isa = PBXBuildFile; fileRef = 181FC54FC260DDB897489EBB /* fract205.ifs */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00110E308B710A45CC47CB7B /* fractint.ifs */ = {isa = PBXFileReference; path = fractint.ifs; sourceTree = "<group>"; };
+		0212F2B82FD61ED8F4D10605 /* Fractal-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Fractal-Bridging-Header.h"; sourceTree = "<group>"; };
+		0377ED5C1151AF4221896BB5 /* FormulaLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormulaLibrary.swift; sourceTree = "<group>"; };
+		06F89F7651FFFABB1161B369 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		084DAFB81BCF1E4B1B8B08A1 /* FractalType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FractalType.swift; sourceTree = "<group>"; };
+		0B80B00CB576473EB667D427 /* julitile.frm */ = {isa = PBXFileReference; path = julitile.frm; sourceTree = "<group>"; };
+		0EC677447A5D5D02E4BC993A /* froth316.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = froth316.map; sourceTree = "<group>"; };
+		10E5C62BAB02208714D6DD01 /* fract002.frm */ = {isa = PBXFileReference; path = fract002.frm; sourceTree = "<group>"; };
+		117AFD2022898DABEDB31896 /* ColorStop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorStop.swift; sourceTree = "<group>"; };
+		11ADEBCC03975526D973D8BF /* neon.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = neon.map; sourceTree = "<group>"; };
+		13F5CCBDD2678038DEA18C41 /* firestrm.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = firestrm.map; sourceTree = "<group>"; };
+		14497A62845391F591473CFE /* green.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = green.map; sourceTree = "<group>"; };
+		14BE767374D37A391B42CB86 /* grey.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = grey.map; sourceTree = "<group>"; };
+		14C79EE9FB51714100BB6036 /* AnimationExportWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationExportWindow.swift; sourceTree = "<group>"; };
+		181FC54FC260DDB897489EBB /* fract205.ifs */ = {isa = PBXFileReference; path = fract205.ifs; sourceTree = "<group>"; };
+		1C917E8532B26AC905DE1B7A /* fract196.frm */ = {isa = PBXFileReference; path = fract196.frm; sourceTree = "<group>"; };
+		21DACD16B5CBED54205FB97D /* fract001.frm */ = {isa = PBXFileReference; path = fract001.frm; sourceTree = "<group>"; };
+		253EC0A005F0CAD5E54604CD /* tiling.lsys */ = {isa = PBXFileReference; path = tiling.lsys; sourceTree = "<group>"; };
+		25465F0F1C04AAE6D44B8AD3 /* defaultw.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = defaultw.map; sourceTree = "<group>"; };
+		2A56F8DB212A5BAD62BD07E0 /* blues.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = blues.map; sourceTree = "<group>"; };
+		2AA9CFFC41CEC3C581A885E9 /* FractalCommands.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FractalCommands.swift; sourceTree = "<group>"; };
+		314AD3342ED28A742817F725 /* penrose.lsys */ = {isa = PBXFileReference; path = penrose.lsys; sourceTree = "<group>"; };
+		3905A2C4E6D7EAA3C347F3CE /* LSystemLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LSystemLibrary.swift; sourceTree = "<group>"; };
+		3F6467C858FB6763B421E10E /* goodega.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = goodega.map; sourceTree = "<group>"; };
+		45CED7BA90A275AAD4EA119D /* fractint.frm */ = {isa = PBXFileReference; path = fractint.frm; sourceTree = "<group>"; };
+		4663E6AE902FA40A93C67528 /* landscap.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = landscap.map; sourceTree = "<group>"; };
+		47B2D1CEF3805BA8990B4C2D /* gamma1.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = gamma1.map; sourceTree = "<group>"; };
+		48572D40A6B7026831F6396D /* royal.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = royal.map; sourceTree = "<group>"; };
+		48EAA4BB9DDFB772ADE7B76A /* HelpOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelpOverlay.swift; sourceTree = "<group>"; };
+		4B0083CFF59A5B1A3EAFB6E5 /* headache.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = headache.map; sourceTree = "<group>"; };
+		4C269DD4F3337DF2915C91EE /* gamma2.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = gamma2.map; sourceTree = "<group>"; };
+		4E723C60094F3F46664E83EB /* FractalApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FractalApp.swift; sourceTree = "<group>"; };
+		52552FED33A762A5AE59B67D /* fract003.frm */ = {isa = PBXFileReference; path = fract003.frm; sourceTree = "<group>"; };
+		5E70EB9CE97E76560DC4A869 /* PaletteEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaletteEditorView.swift; sourceTree = "<group>"; };
+		5E95423C2050CF68EA4BED79 /* Renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Renderer.swift; sourceTree = "<group>"; };
+		5EBD5A34E399ECEC81373237 /* MFR_13_o.frm */ = {isa = PBXFileReference; path = MFR_13_o.frm; sourceTree = "<group>"; };
+		60E20B81D5D6DC7CADE3934A /* IFSLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IFSLibrary.swift; sourceTree = "<group>"; };
+		6400D8497F1FE4CD5EE9622B /* paintjet.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = paintjet.map; sourceTree = "<group>"; };
+		676546E99EDCB0FEBAEB3771 /* Palette.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Palette.swift; sourceTree = "<group>"; };
+		69C43319AF0E7B3ABE15B2DC /* AboutWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutWindow.swift; sourceTree = "<group>"; };
+		729DF57A0901D17EA45216EA /* grid.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = grid.map; sourceTree = "<group>"; };
+		7F06A25F65DFDE23B991D253 /* fract205.lsys */ = {isa = PBXFileReference; path = fract205.lsys; sourceTree = "<group>"; };
+		80F88ED9C96A85CCFAA7EC68 /* MFR_13.frm */ = {isa = PBXFileReference; path = MFR_13.frm; sourceTree = "<group>"; };
+		83BD0DA3628B7B32F1879AA0 /* ikenaga.frm */ = {isa = PBXFileReference; path = ikenaga.frm; sourceTree = "<group>"; };
+		8637823AAC41CDB6C0942C81 /* altern.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = altern.map; sourceTree = "<group>"; };
+		886DE91C558107CB7B8C644D /* Slideshow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Slideshow.swift; sourceTree = "<group>"; };
+		8E154E4B676DA22BFDBAE0B3 /* froth6.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = froth6.map; sourceTree = "<group>"; };
+		9764366708CBD33E8365A580 /* new_if.frm */ = {isa = PBXFileReference; path = new_if.frm; sourceTree = "<group>"; };
+		999530218BEBE185E505608B /* chroma.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = chroma.map; sourceTree = "<group>"; };
+		99FA986D875AD265CCFAEB6A /* froth616.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = froth616.map; sourceTree = "<group>"; };
+		9F88D86A1FA70E4E6CC9B91E /* test.frm */ = {isa = PBXFileReference; path = test.frm; sourceTree = "<group>"; };
+		A00287C8DFF9A27417A94E83 /* ParPickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParPickerView.swift; sourceTree = "<group>"; };
+		A55D10314B150B841A556369 /* AnimationExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnimationExporter.swift; sourceTree = "<group>"; };
+		A7E80A9A8E44D86525D29841 /* ParFile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParFile.swift; sourceTree = "<group>"; };
+		A8B04D31B2895BE853A8C2A7 /* SlideshowOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlideshowOverlay.swift; sourceTree = "<group>"; };
+		AD472EF8A1F1FEDED1A3C8A3 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		ADB619A82590B44C14BD1856 /* newton.frm */ = {isa = PBXFileReference; path = newton.frm; sourceTree = "<group>"; };
+		B1474277CDE396BB8CF1C646 /* fract200.frm */ = {isa = PBXFileReference; path = fract200.frm; sourceTree = "<group>"; };
+		B1BC5E8F84D1F471F7B17266 /* Fractal.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fractal.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B31160F0A2DB814D71CFCB61 /* headach2.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = headach2.map; sourceTree = "<group>"; };
+		BCB722AF497EBEA6EF99D3F1 /* MetalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalView.swift; sourceTree = "<group>"; };
+		BE7641E647D0FE3CB56FFC99 /* FractalState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FractalState.swift; sourceTree = "<group>"; };
+		C0B5C5606A9511A2FC059E0F /* mfr_10.frm */ = {isa = PBXFileReference; path = mfr_10.frm; sourceTree = "<group>"; };
+		C0C5A95932434791DF1A6CF2 /* ShaderTypes.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShaderTypes.h; sourceTree = "<group>"; };
+		CB69E9149843DEF587A8DD2B /* BookmarksWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarksWindow.swift; sourceTree = "<group>"; };
+		CC73230753D04DC289348346 /* fract_sy.frm */ = {isa = PBXFileReference; path = fract_sy.frm; sourceTree = "<group>"; };
+		CEA5889C9A619E3FEAD612A6 /* volcano.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = volcano.map; sourceTree = "<group>"; };
+		D504B66F0E75B868872F2548 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Shaders.metal; sourceTree = "<group>"; };
+		DA205B93BC634181471FC9B8 /* fractint.lsys */ = {isa = PBXFileReference; path = fractint.lsys; sourceTree = "<group>"; };
+		DAC6E1EBD3413E65C4E38C91 /* FractalMTKView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FractalMTKView.swift; sourceTree = "<group>"; };
+		DF399419970224EC8DE72409 /* glasses1.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = glasses1.map; sourceTree = "<group>"; };
+		E09527252EFCA238B832CB89 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E0A09896BB2EB242D8DC5846 /* fierce.frm */ = {isa = PBXFileReference; path = fierce.frm; sourceTree = "<group>"; };
+		E0FCA5E6543D7484008CD869 /* froth3.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = froth3.map; sourceTree = "<group>"; };
+		E1A97DE3A48A3B2AD3D62821 /* Bookmarks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Bookmarks.swift; sourceTree = "<group>"; };
+		E39B6370782B3AE3A7A2B02D /* default.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = default.map; sourceTree = "<group>"; };
+		F04E463C0452BA8F82021968 /* glasses2.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = glasses2.map; sourceTree = "<group>"; };
+		F2DFA530666006D4ADCD15A4 /* lyapunov.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = lyapunov.map; sourceTree = "<group>"; };
+		FB502048D49610C608ABBEC0 /* topo.map */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.module-map"; path = topo.map; sourceTree = "<group>"; };
+		FBCDBC8E19D5CF89916B06DC /* test.lsys */ = {isa = PBXFileReference; path = test.lsys; sourceTree = "<group>"; };
+		FF4B06EAB7881861948ADF43 /* MFR_12.frm */ = {isa = PBXFileReference; path = MFR_12.frm; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4821588FED6DCEBF11E6BA0B /* LSystems */ = {
+			isa = PBXGroup;
+			children = (
+				7F06A25F65DFDE23B991D253 /* fract205.lsys */,
+				DA205B93BC634181471FC9B8 /* fractint.lsys */,
+				314AD3342ED28A742817F725 /* penrose.lsys */,
+				FBCDBC8E19D5CF89916B06DC /* test.lsys */,
+				253EC0A005F0CAD5E54604CD /* tiling.lsys */,
+			);
+			path = LSystems;
+			sourceTree = "<group>";
+		};
+		6DE32BEBC4865257E492B3C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B1BC5E8F84D1F471F7B17266 /* Fractal.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9036BA00D916BB1BDA9C14BD /* Formulas */ = {
+			isa = PBXGroup;
+			children = (
+				E0A09896BB2EB242D8DC5846 /* fierce.frm */,
+				CC73230753D04DC289348346 /* fract_sy.frm */,
+				21DACD16B5CBED54205FB97D /* fract001.frm */,
+				10E5C62BAB02208714D6DD01 /* fract002.frm */,
+				52552FED33A762A5AE59B67D /* fract003.frm */,
+				1C917E8532B26AC905DE1B7A /* fract196.frm */,
+				B1474277CDE396BB8CF1C646 /* fract200.frm */,
+				45CED7BA90A275AAD4EA119D /* fractint.frm */,
+				83BD0DA3628B7B32F1879AA0 /* ikenaga.frm */,
+				0B80B00CB576473EB667D427 /* julitile.frm */,
+				C0B5C5606A9511A2FC059E0F /* mfr_10.frm */,
+				FF4B06EAB7881861948ADF43 /* MFR_12.frm */,
+				5EBD5A34E399ECEC81373237 /* MFR_13_o.frm */,
+				80F88ED9C96A85CCFAA7EC68 /* MFR_13.frm */,
+				9764366708CBD33E8365A580 /* new_if.frm */,
+				ADB619A82590B44C14BD1856 /* newton.frm */,
+				9F88D86A1FA70E4E6CC9B91E /* test.frm */,
+			);
+			path = Formulas;
+			sourceTree = "<group>";
+		};
+		BDF887490BDFCB8D0A5DF7B3 = {
+			isa = PBXGroup;
+			children = (
+				9036BA00D916BB1BDA9C14BD /* Formulas */,
+				F1BDEF977F066A6085CDD87D /* Fractal */,
+				C6A0942089633BF40080ACA8 /* IFS */,
+				4821588FED6DCEBF11E6BA0B /* LSystems */,
+				FF0C865000B13FD1A90656E7 /* Palettes */,
+				6DE32BEBC4865257E492B3C0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BFDF1B752555E4F005156E8A /* Fractal */ = {
+			isa = PBXGroup;
+			children = (
+				C462F3A0DA8D6B9B5F54B026 /* Resources */,
+			);
+			path = Fractal;
+			sourceTree = "<group>";
+		};
+		C462F3A0DA8D6B9B5F54B026 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		C6A0942089633BF40080ACA8 /* IFS */ = {
+			isa = PBXGroup;
+			children = (
+				181FC54FC260DDB897489EBB /* fract205.ifs */,
+				00110E308B710A45CC47CB7B /* fractint.ifs */,
+			);
+			path = IFS;
+			sourceTree = "<group>";
+		};
+		F1BDEF977F066A6085CDD87D /* Fractal */ = {
+			isa = PBXGroup;
+			children = (
+				69C43319AF0E7B3ABE15B2DC /* AboutWindow.swift */,
+				A55D10314B150B841A556369 /* AnimationExporter.swift */,
+				14C79EE9FB51714100BB6036 /* AnimationExportWindow.swift */,
+				06F89F7651FFFABB1161B369 /* Assets.xcassets */,
+				E1A97DE3A48A3B2AD3D62821 /* Bookmarks.swift */,
+				CB69E9149843DEF587A8DD2B /* BookmarksWindow.swift */,
+				117AFD2022898DABEDB31896 /* ColorStop.swift */,
+				AD472EF8A1F1FEDED1A3C8A3 /* ContentView.swift */,
+				0377ED5C1151AF4221896BB5 /* FormulaLibrary.swift */,
+				0212F2B82FD61ED8F4D10605 /* Fractal-Bridging-Header.h */,
+				4E723C60094F3F46664E83EB /* FractalApp.swift */,
+				2AA9CFFC41CEC3C581A885E9 /* FractalCommands.swift */,
+				DAC6E1EBD3413E65C4E38C91 /* FractalMTKView.swift */,
+				BE7641E647D0FE3CB56FFC99 /* FractalState.swift */,
+				084DAFB81BCF1E4B1B8B08A1 /* FractalType.swift */,
+				48EAA4BB9DDFB772ADE7B76A /* HelpOverlay.swift */,
+				60E20B81D5D6DC7CADE3934A /* IFSLibrary.swift */,
+				E09527252EFCA238B832CB89 /* Info.plist */,
+				3905A2C4E6D7EAA3C347F3CE /* LSystemLibrary.swift */,
+				BCB722AF497EBEA6EF99D3F1 /* MetalView.swift */,
+				676546E99EDCB0FEBAEB3771 /* Palette.swift */,
+				5E70EB9CE97E76560DC4A869 /* PaletteEditorView.swift */,
+				A7E80A9A8E44D86525D29841 /* ParFile.swift */,
+				A00287C8DFF9A27417A94E83 /* ParPickerView.swift */,
+				5E95423C2050CF68EA4BED79 /* Renderer.swift */,
+				D504B66F0E75B868872F2548 /* Shaders.metal */,
+				C0C5A95932434791DF1A6CF2 /* ShaderTypes.h */,
+				886DE91C558107CB7B8C644D /* Slideshow.swift */,
+				A8B04D31B2895BE853A8C2A7 /* SlideshowOverlay.swift */,
+				BFDF1B752555E4F005156E8A /* Fractal */,
+			);
+			path = Fractal;
+			sourceTree = "<group>";
+		};
+		FF0C865000B13FD1A90656E7 /* Palettes */ = {
+			isa = PBXGroup;
+			children = (
+				8637823AAC41CDB6C0942C81 /* altern.map */,
+				2A56F8DB212A5BAD62BD07E0 /* blues.map */,
+				999530218BEBE185E505608B /* chroma.map */,
+				E39B6370782B3AE3A7A2B02D /* default.map */,
+				25465F0F1C04AAE6D44B8AD3 /* defaultw.map */,
+				13F5CCBDD2678038DEA18C41 /* firestrm.map */,
+				E0FCA5E6543D7484008CD869 /* froth3.map */,
+				8E154E4B676DA22BFDBAE0B3 /* froth6.map */,
+				0EC677447A5D5D02E4BC993A /* froth316.map */,
+				99FA986D875AD265CCFAEB6A /* froth616.map */,
+				47B2D1CEF3805BA8990B4C2D /* gamma1.map */,
+				4C269DD4F3337DF2915C91EE /* gamma2.map */,
+				DF399419970224EC8DE72409 /* glasses1.map */,
+				F04E463C0452BA8F82021968 /* glasses2.map */,
+				3F6467C858FB6763B421E10E /* goodega.map */,
+				14497A62845391F591473CFE /* green.map */,
+				14BE767374D37A391B42CB86 /* grey.map */,
+				729DF57A0901D17EA45216EA /* grid.map */,
+				B31160F0A2DB814D71CFCB61 /* headach2.map */,
+				4B0083CFF59A5B1A3EAFB6E5 /* headache.map */,
+				4663E6AE902FA40A93C67528 /* landscap.map */,
+				F2DFA530666006D4ADCD15A4 /* lyapunov.map */,
+				11ADEBCC03975526D973D8BF /* neon.map */,
+				6400D8497F1FE4CD5EE9622B /* paintjet.map */,
+				48572D40A6B7026831F6396D /* royal.map */,
+				FB502048D49610C608ABBEC0 /* topo.map */,
+				CEA5889C9A619E3FEAD612A6 /* volcano.map */,
+			);
+			path = Palettes;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8ACFBD5DDE5597FD252A1139 /* Fractal */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A56C103CDD8BDA7F5B9AB94B /* Build configuration list for PBXNativeTarget "Fractal" */;
+			buildPhases = (
+				AEB1AEBD07CA0C782B5CB4F2 /* Sources */,
+				297ED4C2A71B878B8DEA2324 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Fractal;
+			packageProductDependencies = (
+			);
+			productName = Fractal;
+			productReference = B1BC5E8F84D1F471F7B17266 /* Fractal.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		51D350098F62C95003303706 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					8ACFBD5DDE5597FD252A1139 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 20F5E8915BBB6BA66D70DF8B /* Build configuration list for PBXProject "Fractal" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BDF887490BDFCB8D0A5DF7B3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 6DE32BEBC4865257E492B3C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8ACFBD5DDE5597FD252A1139 /* Fractal */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		297ED4C2A71B878B8DEA2324 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74364D75FA0000169A87B33E /* Assets.xcassets in Resources */,
+				4E8CCA7446B0701A903B0F49 /* MFR_12.frm in Resources */,
+				252AAD5E28A972928D0E7694 /* MFR_13.frm in Resources */,
+				915C22AB672B23D3121AB169 /* MFR_13_o.frm in Resources */,
+				B6968F1AE7586A311190BC30 /* altern.map in Resources */,
+				007EAD833B75568C33F48847 /* blues.map in Resources */,
+				3B644A6F3CC96A6AC5CC07A9 /* chroma.map in Resources */,
+				2855C44518867E22091137B2 /* default.map in Resources */,
+				BF6BA8DD0AD9865C4CB770AD /* defaultw.map in Resources */,
+				C46E2991DDD881874EA114CF /* fierce.frm in Resources */,
+				DAA8392F0839A18248C97BE0 /* firestrm.map in Resources */,
+				C192B7563F4773538A27BBB7 /* fract001.frm in Resources */,
+				79D2D3B5CBF7D7DB8FE3EBA3 /* fract002.frm in Resources */,
+				39A1BCE250534FB11E0F983E /* fract003.frm in Resources */,
+				ECA250D37CFBCE9DA05865B2 /* fract196.frm in Resources */,
+				3354D6C435C1A9CE1A08699F /* fract200.frm in Resources */,
+				FBD1ECCA414F2DFCB279C41B /* fract205.ifs in Resources */,
+				C7DE2E18F40B1F28ABBE2B57 /* fract205.lsys in Resources */,
+				F1D5D3C8D8F90C21D55E805B /* fract_sy.frm in Resources */,
+				8999EE664D76E5116C9A5806 /* fractint.frm in Resources */,
+				C7E19749FB69C5E7433FCFBB /* fractint.ifs in Resources */,
+				D4037DAD875B2C193989E3C5 /* fractint.lsys in Resources */,
+				0975D8557CFDF5250702C1C8 /* froth3.map in Resources */,
+				BE4376E9C24054EE9C677CCA /* froth316.map in Resources */,
+				CF804BBF17EE4174C2EB8058 /* froth6.map in Resources */,
+				AA63F1FFAE3AE83A87E14051 /* froth616.map in Resources */,
+				1D376FBB0210C15AF5AFF06F /* gamma1.map in Resources */,
+				D34106B5CBC0AA93FB8F50DD /* gamma2.map in Resources */,
+				5A5757F8EAD0D8538FDD5649 /* glasses1.map in Resources */,
+				EFEB0BFE1097A56C3AE38AA6 /* glasses2.map in Resources */,
+				7181B0396F77538CDC183862 /* goodega.map in Resources */,
+				712F4B0F132255FFC2C086CC /* green.map in Resources */,
+				0702FB033E00F4E718DCF5BB /* grey.map in Resources */,
+				977A84A5FAB41C20492E369E /* grid.map in Resources */,
+				C8308AC21997C5012CB8B19B /* headach2.map in Resources */,
+				1E3802E0C4CD74408001B8C3 /* headache.map in Resources */,
+				4B046320EBDDE8C6D7884411 /* ikenaga.frm in Resources */,
+				B9E89FFB374B3C0D27EC78F4 /* julitile.frm in Resources */,
+				E65A4D3C8D8762809B75CC11 /* landscap.map in Resources */,
+				EED00BEB88AB3B38EA7B9FFA /* lyapunov.map in Resources */,
+				1DB7C515A856A3893BDFBAC3 /* mfr_10.frm in Resources */,
+				F2BB4C798CE043C8A6E39701 /* neon.map in Resources */,
+				DFC77213196A5A9958005A5E /* new_if.frm in Resources */,
+				5EB6AA156C3E06FBD1C1E1F8 /* newton.frm in Resources */,
+				638DB25F485DE936067CA601 /* paintjet.map in Resources */,
+				F44211EE6647AB3F07844BE4 /* penrose.lsys in Resources */,
+				A1F9ED799C46FA615B0B5718 /* royal.map in Resources */,
+				1F34D646E3419D7BFC7DE9DF /* test.frm in Resources */,
+				6486E67D2AEEF50261E18916 /* test.lsys in Resources */,
+				BC3666F6824D66847B47F817 /* tiling.lsys in Resources */,
+				7CAF62F6B3E4DB28B5ABF765 /* topo.map in Resources */,
+				F6284A5FB485214992916181 /* volcano.map in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AEB1AEBD07CA0C782B5CB4F2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				84D2C4BC07D7F97087C3705A /* AboutWindow.swift in Sources */,
+				5F1E6776FD43556FD1DE6B55 /* AnimationExportWindow.swift in Sources */,
+				05CE5E1E732A7A67E8CA10C0 /* AnimationExporter.swift in Sources */,
+				3F862283C62447CFEF36CE0F /* Bookmarks.swift in Sources */,
+				53C10D28620EAF6613CA7649 /* BookmarksWindow.swift in Sources */,
+				1CEC860D9F29CF260D1A13CB /* ColorStop.swift in Sources */,
+				5FEBDCF2AA683DE2675BD0F7 /* ContentView.swift in Sources */,
+				4BCB27FBE2E2FFF555D9CC50 /* FormulaLibrary.swift in Sources */,
+				A64CE4A8E794D7B411C16C81 /* FractalApp.swift in Sources */,
+				785A4B9747F7C9FA64C4E17A /* FractalCommands.swift in Sources */,
+				F2E6266D950AE79007744C1E /* FractalMTKView.swift in Sources */,
+				1A3F2CB25B44DF365FC70A08 /* FractalState.swift in Sources */,
+				267848B21923F9F28FF4FDB4 /* FractalType.swift in Sources */,
+				9649302A03E7F32C73DF0613 /* HelpOverlay.swift in Sources */,
+				0407BBE9584EA76AB5C3CB57 /* IFSLibrary.swift in Sources */,
+				35DBE3AC02F8333D67C8CBE9 /* LSystemLibrary.swift in Sources */,
+				1EBA1C1C867F2511E0D8EDED /* MetalView.swift in Sources */,
+				1972518E02669D7165E81310 /* Palette.swift in Sources */,
+				29F063A1BC51310A62E448A2 /* PaletteEditorView.swift in Sources */,
+				82EFA5B1FFEC1AB217CAE4E1 /* ParFile.swift in Sources */,
+				9CE3F60FF48D98B2692A438A /* ParPickerView.swift in Sources */,
+				ADE7462E6A7B38CAFFF137D4 /* Renderer.swift in Sources */,
+				47B32D3B9256B4AA960CBEC6 /* Shaders.metal in Sources */,
+				044D566AB6657046366AC208 /* Slideshow.swift in Sources */,
+				D32244F9C744DC9C93F8E6CE /* SlideshowOverlay.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		0641EFD8BB67C131DEA3E395 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Fractal/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		4D10D9BA4FB59579F090657A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = NO;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simoncraig.Fractal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OBJC_BRIDGING_HEADER = "Fractal/Fractal-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		E5B0D65796A82D661019DC24 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Fractal/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		E666EDB7A57F41C385C3E3A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				COPY_PHASE_STRIP = NO;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = NO;
+				PRODUCT_BUNDLE_IDENTIFIER = com.simoncraig.Fractal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = "Fractal/Fractal-Bridging-Header.h";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		20F5E8915BBB6BA66D70DF8B /* Build configuration list for PBXProject "Fractal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D10D9BA4FB59579F090657A /* Debug */,
+				E666EDB7A57F41C385C3E3A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A56C103CDD8BDA7F5B9AB94B /* Build configuration list for PBXNativeTarget "Fractal" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0641EFD8BB67C131DEA3E395 /* Debug */,
+				E5B0D65796A82D661019DC24 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 51D350098F62C95003303706 /* Project object */;
+}
